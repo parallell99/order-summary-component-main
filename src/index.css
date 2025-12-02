@@ -1,0 +1,10 @@
+@font-face {
+    font-family: redhat;
+    src: url('./assets/font/RedHatDisplay-VariableFont_wght.ttf');
+}
+@import "tailwindcss";
+
+
+@theme{
+    --font-primary:'redhat','sans,serif'
+}
